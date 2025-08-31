@@ -1,0 +1,93 @@
+/* Make the whole app center */
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f2f2f2;
+  font-family: Arial, sans-serif;
+}
+
+/* Card container */
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 350px;
+  border: 1px solid #ddd;
+}
+
+/* Title */
+.card h1 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #333;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:first-child {
+  background: #4a90e2;
+  color: white;
+}
+
+button:first-child:hover {
+  background: #357ab7;
+}
+
+button:last-child {
+  background: #e94e77;
+  color: white;
+}
+
+button:last-child:hover {
+  background: #c23a5d;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Coin animation area */
+.coin-area {
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.coin {
+  font-size: 40px;
+}
+
+/* Result box */
+.result-box {
+  background: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  margin-top: 15px;
+}
+
+.message {
+  font-size: 18px;
+  margin-top: 8px;
+}
